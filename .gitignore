@@ -1,0 +1,6 @@
+*.gba
+*.zip
+*.bin
+__pycache__/
+*.pyc
+_verify*.gba
